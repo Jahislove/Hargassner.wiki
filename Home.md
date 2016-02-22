@@ -12,16 +12,17 @@ conditions nécessaire :
 
 1 - version simple (temps réel uniquement):
 
-    -chaudière hargassner avec régulation touchtronic branchée sur le réseau local
-    -ce site web hébergé sur un serveur web/PHP sur le même réseau local
+*     -chaudière hargassner avec régulation touchtronic branchée sur le réseau local
+*     -ce site web hébergé sur un serveur web/PHP sur le même réseau local
 
 2 - version avancé (temps réel + historique):
 
-    -même chose +
-    -base MySQL ou MariaDB, celle ci peut être hébergée n'importe ou
-    -script python pour enregistrer les données https://github.com/Jahislove/hargassner-python, peut être hébergé n'importe ou du moment que python est installé sur la machine
+*     -même chose +
+*     -base MySQL ou MariaDB, celle ci peut être hébergée n'importe ou
+*     -script python pour enregistrer les données https://github.com/Jahislove/hargassner-python, peut être hébergé n'importe ou du moment que python est installé sur la machine
 
 Voici ma configuration:
--site web sur NAS synology DS411J
--BDD MariaDB sur NAS synology DS411J
--script python sur Raspberry pi (j'aurais pu utiliser le NAS , mais je centralise tous mes script python domotique sur le pi)
+
+* -site web sur NAS synology DS411J
+* -BDD MariaDB sur NAS synology DS411J
+* -script python sur Raspberry pi (j'aurais pu utiliser le NAS , mais je centralise tous mes script python domotique sur le pi)
