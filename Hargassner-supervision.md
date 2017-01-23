@@ -1,6 +1,7 @@
 site web permettant la visualisation en temps réel d'une chaudière Hargassner + touchtronic
-Il fonctionne sous Firefox et Chrome mais pas sous internet explorer et Edge (peut etre qu'un jour microsoft se décidera à respecter les standards)
-
+![demo1](https://github.com/Jahislove/Hargassner/blob/master/img/demo1.jpg)
+![demo2](https://github.com/Jahislove/Hargassner/blob/master/img/demo2.jpg)
+![demo3](https://github.com/Jahislove/Hargassner/blob/master/img/demo3.jpg)
 Ce site web permet de monitorer une chaudière à granulés Hargassner . Dans sa version simple (temps réel uniquement) il ne nécessite qu'un serveur apache/php impérativement sur votre réseau local. Pour utiliser les menus supplémentaires et naviguer dans l'historique , il faut une base MySQL en plus.
 
 La Chaudière dialogue par telnet , ce protocole n'est pas du tout sécurisé . C'est pour cette raison qu'il est nécessaire d'héberger le site web en local , afin d'éviter de diffuser le telnet sur internet.
