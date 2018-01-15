@@ -32,3 +32,6 @@ Voici ma configuration:
 * -site web sur NAS synology DS411J
 * -BDD MariaDB sur NAS synology DS411J
 * -script python sur Raspberry pi (j'aurais pu utiliser le NAS , mais je centralise tous mes script python domotique sur le pi)
+
+
+pour l'installation voir https://github.com/Jahislove/Hargassner/wiki/installation
