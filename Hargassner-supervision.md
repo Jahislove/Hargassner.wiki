@@ -21,7 +21,11 @@ conditions nécessaire :
 
 *     -même chose +
 *     -base MySQL ou MariaDB, celle ci peut être hébergée n'importe ou
-*     -script python pour enregistrer les données https://github.com/Jahislove/hargassner-python, peut être hébergé n'importe ou du moment que python est installé sur la machine
+ 
+le remplissage de la base peut se faire de 2 manières :
+ * la manière simple : en utilisant le script php stockBDD.php fourni (voir le fichier installation.txt)
+ * la manière compliquée : un script python tournant sur un raspberry pi , cette methode offre toutefois l'avantage de disposer d'une base SQlite de secours pour stocker temporairement les données en cas d'indispo de MySQL
+   voir ici  https://github.com/Jahislove/hargassner-python
 
 Voici ma configuration:
 
