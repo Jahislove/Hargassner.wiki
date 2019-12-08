@@ -1,8 +1,8 @@
 problème de mise a jour automatique
 
-si vous avez une erreur du style "Erreur de telechargement : annulation de l'installation" 
-=> vérifiez les droits de votre répertoire d'installation : 
-.../web/hargassner  ou .../www/hargassner 
+si vous avez une erreur du style "Erreur de telechargement : annulation de l'installation"  
+=> vérifiez les droits de votre répertoire d'installation :  
+.../web/hargassner  ou .../www/hargassner  
 sur synology /volume1/web/hargassner 
 
 soit vous modifiez le proprietaire du répertoire en http  
