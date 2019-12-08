@@ -22,16 +22,14 @@ conditions nécessaire :
 *     -même chose +
 *     -base MySQL ou MariaDB, celle ci peut être hébergée n'importe ou
  
-le remplissage de la base peut se faire de 2 manières :
- * la manière simple : en utilisant le script php stockBDD.php fourni (voir le fichier installation.txt)
- * la manière compliquée : un script python tournant sur un raspberry pi , cette methode offre toutefois l'avantage de disposer d'une base SQlite de secours pour stocker temporairement les données en cas d'indispo de MySQL
-   voir ici  https://github.com/Jahislove/hargassner-python
+le remplissage de la base se fait en utilisant le script php stockBDD.php fourni (voir le fichier installation.txt)
+ 
 
 Voici ma configuration:
 
-* -site web sur NAS synology DS411J
-* -BDD MariaDB sur NAS synology DS411J
-* -script python sur Raspberry pi (j'aurais pu utiliser le NAS , mais je centralise tous mes script python domotique sur le pi)
+* -site web sur NAS synology DS916
+* -BDD MariaDB 10 sur NAS synology DS916
+
 
 
 pour l'installation voir https://github.com/Jahislove/Hargassner/wiki/installation
