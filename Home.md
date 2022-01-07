@@ -1,4 +1,5 @@
-site web permettant la visualisation en temps réel d'une chaudière Hargassner + touchtronic
+site web permettant la visualisation en temps réel d'une chaudière Hargassner 
+(english at bottom)
 ![demo1](https://github.com/Jahislove/Hargassner/blob/master/img/demo1.jpg)
 ![demo2](https://github.com/Jahislove/Hargassner/blob/master/img/demo2.jpg)
 ![demo3](https://github.com/Jahislove/Hargassner/blob/master/img/demo3.jpg)
@@ -33,3 +34,42 @@ Voici ma configuration:
 
 
 pour l'installation voir https://github.com/Jahislove/Hargassner/wiki/installation
+
+***
+
+website allowing the real-time visualization of a Hargassner boiler
+
+This website allows you to monitor a Hargassner pellet boiler. 
+
+In its simple version (real time only) it only requires an apache / php server on your local network. 
+
+To use the additional menus and navigate in the history, you need an additional MySQL database.
+
+The Boiler dialogues by telnet, this protocol is not secure at all. 
+
+It is for this reason that it is necessary to host the website locally, in order to avoid broadcasting the telnet on the internet.
+
+This site is initially developed for a NanoPK. But it is compatible with a Classic or HSV model
+
+
+necessary conditions:
+1. simple version (real time only, aka main page only):
+
+` -hargassner boiler on local network`
+
+` -this web site hosted on apache/PHP server on same local network`
+
+2. advanced version (real time + history):
+
+` -same as above + `
+
+` -MySQL or MariaDB database`
+
+filling the database is done using the php script stockBDD.php provided (see the installation wiki)
+
+Here is my configuration:
+
+* -website on NAS synology DS916 (apache 2.2 , php7.4)
+* -BDD MariaDB 10 on same synology DS916 NAS
+
+for installation see [https://github.com/Jahislove/Hargassner/wiki/Installation-english](https://github.com/Jahislove/Hargassner/wiki/Installation-english)
