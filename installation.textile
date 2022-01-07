@@ -1,10 +1,10 @@
 Supervision chaudiere Hargassner
-auteur : JahisLove 2015-2021
+auteur : JahisLove 2015-2022
 
 pour faire fonctionner ce site vous avez besoin :
 
 un serveur sur lequel tourne :
-* une base MySQL (ou MariaDB) version 5 ou 10
+* une base MySQL (ou MariaDB) version 5 ou 10(preferable)
 * un serveur web (apache)
 * php 7.x avec les extensions mysqli , openssl et zip
  
@@ -18,6 +18,7 @@ Je ne détaille pas l'installation des produits ci dessus , Google saura mieux v
 *partie web :*
 le répertoire et sous répertoires du site sont a copier dans un sous repertoire hargassner du repertoire web(ou www) du serveur.
 /mon_chemin/web/hargassner
+
 vous devez personnaliser le fichier dans conf/config.inc.php
 
 le site sera accessible a partir de l'adresse de votre serveur :
@@ -27,8 +28,9 @@ http://ip_mon_serveur/hargassner
 dans votre logiciel d'administration ( ex phpmyadmin) vous devez executer la requete situé :
 conf/create_db_user.sql
 
-celle-ci va créer une base de données avec ses tables et son utilisateur hargassner( mot de passe : password)
-
+celle-ci va créer une base de données avec ses tables et son utilisateur : hargassner( mot de passe : password)
+au cas ou votre mySQL exige un password plus robuste , vous pouvez décommenter la section 
+--GRANT USAGE ON *.* TO 'hargassner'@'%' IDENTIFIED BY PASSWORD
 
 *partie enregistrement des données:*
 maintenant , il faut écouter la chaudière et stocker les données :
