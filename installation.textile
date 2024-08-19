@@ -23,7 +23,6 @@ vous devez personnaliser le fichier dans conf/config.inc.php avec
 -IP chaudiere
 -IP MySQL
 -password  si vous l'avez changé
--version du firmware
 -taille du silo
 
 le site sera accessible a partir de l'adresse de votre serveur :
