@@ -26,7 +26,6 @@ you must customize the file in conf/config.inc.php with
 * -IP boiler
 * -IP MySQL
 * -password  if changed
-* -firmware version 
 * -silo size
 
 the site will be accessible from the address of your server:
